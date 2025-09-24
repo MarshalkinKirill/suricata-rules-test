@@ -1,0 +1,4 @@
+ # alert udp any any -> any any (msg:"CRITICAL UDP TEST"; sid:111; priority:1;)
+#alert udp any any -> any any (msg:"CRITICAL UDP TEST"; sid:121; priority:1;)
+ #  ## # alert udp any any -> any any (msg:"CRITICAL UDP TEST"; sid:131; priority:1;)
+alert udp any any -> any any (msg:"CRITICAL UDP TEST"; sid:141; priority:1;)
